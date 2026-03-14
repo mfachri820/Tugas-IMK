@@ -11,6 +11,36 @@
 /[Ll]ogs/
 /[Uu]ser[Ss]ettings/
 *.log
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uilds/
+/[Bb]uild/
+/[Ll]ogs/
+/[Mm]emoryCaptures/
+/[Uu]ser[Ss]ettings/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+**/Library/
+**/Temp/
+**/Obj/
+**/Builds/
+**/Logs/
+**/MemoryCaptures/
+**/*.so
+**/*.dylib
 
 # MemoryCaptures can get excessive in size.
 # They also could contain extremely sensitive data
